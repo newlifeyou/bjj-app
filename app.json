@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "bjj-app",
+    "name": "주짓수 일지",
     "slug": "bjj-app",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -11,15 +11,26 @@
     },
     "android": {
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
+        "backgroundColor": "#2448C8",
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.bjjapp.journal"
     },
     "web": {
+      "bundler": "metro",
+      "output": "single",
       "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "@react-native-community/datetimepicker"
+    ],
+    "scheme": "bjjapp",
+    "experiments": {
+      "typedRoutes": true
     }
   }
 }

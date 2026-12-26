@@ -1,0 +1,15 @@
+export const C = {
+  bg: '#F4F5F7',
+  card: '#FFFFFF',
+  ink: '#14171F',
+  ink2: '#3A4050',
+  muted: '#5B6170',
+  line: '#E3E6EB',
+  lineSoft: '#EEF0F3',
+  field: '#C9CED6',
+  blue: '#2448C8',
+  blueDark: '#16318F',
+  blueSoft: '#EDF1FD',
+  warn: '#9A4A00',
+  danger: '#B42318',
+};
